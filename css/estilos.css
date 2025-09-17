@@ -1,0 +1,42 @@
+/* Personalización de colores */
+.bg-primary {
+  background-color: #e67e22 !important;
+}
+/*barra panaderia*/
+.navbar-black .navbar-brand {
+  font-weight: bold;
+  color: #f8f8f8 !important;
+}
+
+/* Estilo para tarjetas */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 10px 8px rgba(29, 21, 21, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #e67e22;
+  border-color: #e67e22;
+}
+
+.btn-primary:hover {
+  background-color: #d35400;
+  border-color: #d35400;
+}
+
+/* pie de pagina */
+footer {
+  background-color: #333;
+}
+
+/* Textos */
+h1, h2, h3 {
+  font-family: 'Georgia', serif;
+  color: #333;
+}
